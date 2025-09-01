@@ -36,23 +36,23 @@ QuackGPT is more than just a chatbot—it's your personal oracle for the DuckCha
 ### Installation
 
 1. **Clone the repository**
-\`\`\`bash
-git clone https://github.com/your-username/quackgpt.git
+```bash
+git clone [https://github.com/web3sim/QuackGPT](https://github.com/web3sim/QuackGPT)
 cd quackgpt
-\`\`\`
+```
 
 2. **Install dependencies**
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 3. **Environment setup**
-\`\`\`bash
+```bash
 cp .env.local.example .env.local
-\`\`\`
+```
 
 Edit `.env.local`:
-\`\`\`env
+```env
 # Required: Your Anthropic API key
 ANTHROPIC_API_KEY=sk-ant-api03-your-key-here
 
@@ -60,12 +60,12 @@ ANTHROPIC_API_KEY=sk-ant-api03-your-key-here
 DUCK_TOKEN_CONTRACT=0xdA65892eA771d3268610337E9964D916028B7dAD
 DUCKSCAN_API_URL=https://scan.duckchain.io/api
 DUCKCHAIN_RPC_URL=https://rpc.duckchain.io
-\`\`\`
+```
 
 4. **Start development server**
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 5. **Open in browser**
 Navigate to [http://localhost:3000](http://localhost:3000)
@@ -74,13 +74,13 @@ Navigate to [http://localhost:3000](http://localhost:3000)
 
 Add DuckChain mainnet to MetaMask with these details:
 
-\`\`\`
+```
 Network Name: DuckChain Mainnet
 RPC URL: https://rpc.duckchain.io
 Chain ID: 5545 (0x15a9)
 Currency Symbol: TON
 Block Explorer: https://scan.duckchain.io
-\`\`\`
+```
 
 Or click "Connect Wallet" in the app for automatic setup!
 
@@ -152,7 +152,7 @@ src/
 ## 🔌 API Reference
 
 ### Chat Endpoint
-\`\`\`typescript
+```typescript
 POST /api/chat
 Content-Type: application/json
 
@@ -162,16 +162,16 @@ Content-Type: application/json
   "mode": "oracle" | "meme" | "dev",
   "freeTimeRemaining": 120
 }
-\`\`\`
+```
 
 ### Response Format
-\`\`\`typescript
+```typescript
 {
   "response": "🔮 Oracle reveals...",
   "intent": "onchain_balance",
   "freeTimeRemaining": 110
 }
-\`\`\`
+```
 
 ### Intent Types
 - `onchain_balance` - Wallet and token balances
@@ -183,13 +183,13 @@ Content-Type: application/json
 ## 🛠️ Development
 
 ### Available Scripts
-\`\`\`bash
+```bash
 npm run dev          # Start development server
 npm run build        # Build for production
 npm run start        # Start production server
 npm run lint         # Run ESLint
 npm run type-check   # TypeScript type checking
-\`\`\`
+```
 
 ### Environment Variables
 | Variable | Description | Required |
@@ -207,12 +207,12 @@ npm run type-check   # TypeScript type checking
 4. **Test with different personality modes**
 
 Example:
-\`\`\`typescript
+```typescript
 async function handleNewIntent(query: string, mode: PersonalityMode) {
   // Your implementation here
   return response
 }
-\`\`\`
+```
 
 ## 🚀 Deployment
 
@@ -228,13 +228,6 @@ Compatible with any platform supporting Node.js and Next.js:
 - **Railway**
 - **AWS Amplify**
 - **DigitalOcean Apps**
-
-### Production Checklist
-- [ ] Set up production Anthropic API key
-- [ ] Configure environment variables
-- [ ] Test wallet connection on mainnet
-- [ ] Verify DuckScan API access
-- [ ] Set up monitoring and analytics
 
 ## 🔒 Security
 
@@ -306,9 +299,8 @@ We welcome contributions! Here's how to get started:
 ### Getting Help
 
 - **Documentation**: Check this README
-- **Issues**: [GitHub Issues](https://github.com/your-username/quackgpt/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/quackgpt/discussions)
-- **DuckChain**: [Official Discord](https://discord.gg/duckchain)
+- **Issues**: [GitHub Issues](https://github.com/web3sim/QuackGPT/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/web3sim/QuackGPT/discussions)
 
 ## 📄 License
 
@@ -320,15 +312,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Anthropic** - For Claude AI capabilities
 - **Next.js Team** - For the incredible React framework
 - **Community** - For feedback and contributions
-
-## 🔗 Links
-
-- **DuckChain Explorer**: https://scan.duckchain.io/
-- **DuckChain Dev Hub**: https://diary.duckchain.io/2.-users-and-developers/2.3-developer-hub
-- **DUCK Token**: 0xdA65892eA771d3268610337E9964D916028B7dAD
-- **Live Demo**: [Coming Soon]
-
----
 
 <div align="center">
   <strong>Built with 🦆 for the DuckChain ecosystem</strong>
