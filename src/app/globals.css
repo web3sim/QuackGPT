@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for QuackGPT */
+.duck-gradient {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #FF8C00 100%);
+}
+
+.chat-bubble {
+  @apply max-w-md p-3 rounded-lg shadow-lg;
+}
+
+.chat-bubble.user {
+  @apply bg-blue-500 text-white ml-auto;
+}
+
+.chat-bubble.bot {
+  @apply bg-white border border-gray-200 mr-auto;
+}
+
+.duck-card {
+  @apply bg-white rounded-xl shadow-lg p-6 border-2 border-duck-200 hover:border-duck-400 transition-all duration-300;
+}
+
+.typing-indicator {
+  @apply flex space-x-1;
+}
+
+.typing-dot {
+  @apply w-2 h-2 bg-gray-400 rounded-full animate-bounce;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.2s;
+}
